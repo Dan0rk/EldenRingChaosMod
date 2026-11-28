@@ -1,3 +1,6 @@
+# This is a german translation of the visible interface for the stream.
+> Please read the full README of the project underneath!
+
 # **Elden Ring Chaos Mod**
 ## Twitch integration Chaos Mod for Elden Ring using [**tmi.js**](https://tmijs.com/) and [**Cheat Engine**](https://www.cheatengine.org/), developed by [**Sonku**](https://twitch.tv/sonku___) and [**devPoland**](https://twitch.tv/devpoland).
 
