@@ -1,285 +1,61 @@
 {
     "channel": "-",
     "triggers": {
-        "Ultra Speed": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "Hypersonic Speed": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "Slow Down": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "Hitless Challenge": {
-            "chance": 20,
-            "basechance": 20,
-            "enabled": true
-        },
-        "No Stamina": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "Heal HP": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "Kill Player": {
-            "chance": 10,
-            "basechance": 10,
-            "enabled": true
-        },
-        "Laggy Player": {
-            "chance": 80,
-            "basechance": 80,
-            "enabled": true
-        },
-        "Slow Motion": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "Double Time": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "Fake Crash": {
-            "chance": 70,
-            "basechance": 70,
-            "enabled": true
-        },
-        "Bad PC": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "Aussie Simulator": {
-            "chance": 40,
-            "basechance": 40,
-            "enabled": true
-        },
-        "Ultra Zoom": {
-            "chance": 35,
-            "basechance": 35,
-            "enabled": true
-        },
-        "Quake Pro FOV": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "Giant Player": {
-            "chance": 75,
-            "basechance": 75,
-            "enabled": true
-        },
-        "Small Player": {
-            "chance": 75,
-            "basechance": 75,
-            "enabled": true
-        },
-        "Wide Player": {
-            "chance": 75,
-            "basechance": 75,
-            "enabled": true
-        },
-        "Paper Mario": {
-            "chance": 75,
-            "basechance": 75,
-            "enabled": true
-        },
-        "Glitchy Player": {
-            "chance": 35,
-            "basechance": 35,
-            "enabled": true
-        },
-        "Random Weapon": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "Random Weapon Every Second": {
-            "chance": 50,
-            "basechance": 50,
-            "enabled": true
-        },
-        "Stop Moving": {
-            "chance": 20,
-            "basechance": 20,
-            "enabled": true
-        },
-        "TP all NPCs to Player": {
-            "chance": 10,
-            "basechance": 10,
-            "enabled": true
-        },
-        "TP Player to random NPC": {
-            "chance": 10,
-            "basechance": 10,
-            "enabled": true
-        },
-        "Teleport to random grace": {
-            "chance": 20,
-            "basechance": 20,
-            "enabled": true
-        },
-        "-5 or +5 to random stat": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "-5 or +5 to Vigor": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "-5 or +5 to Mind": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "-5 or +5 to Endurance": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "-5 or +5 to Strength": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "-5 or +5 to Dexterity": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "-5 or +5 to Intelligence": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "-5 or +5 to Faith": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "-5 or +5 to Arcane": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "Spawn 3 Dogs": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "Spawn 3 Rats": {
-            "chance": 80,
-            "basechance": 80,
-            "enabled": true
-        },
-        "Spawn 3 Hawks": {
-            "chance": 40,
-            "basechance": 40,
-            "enabled": true
-        },
-        "Spawn Promised Consort Radahn": {
-            "chance": 10,
-            "basechance": 10,
-            "enabled": true
-        },
-        "Spawn Fake Promised Consort Radahn": {
-            "chance": 60,
-            "basechance": 60,
-            "enabled": true
-        },
-        "Randomise All Stats": {
-            "chance": 15,
-            "basechance": 15,
-            "enabled": true
-        },
-        "GIVE RANDOM TALISMAN": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "GIVE RANDOM ITEM": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "GIVE RANDOM WEAPON": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "GIVE RANDOM ARMOR": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "SPAWN MALENIA": {
-            "chance": 10,
-            "basechance": 10,
-            "enabled": true
-        },
-        "SPAWN INVISIBLE ASSASIN": {
-            "chance": 15,
-            "basechance": 15,
-            "enabled": true
-        },
-        "SPAWN A FRIENDLY DOG": {
-            "chance": 100,
-            "basechance": 100,
-            "enabled": true
-        },
-        "Play Random Cutscene": {
-            "chance": 30,
-            "basechance": 30,
-            "enabled": true
-        },
-        "SPAWN A POT FRIEND": {
-            "chance": 80,
-            "basechance": 80,
-            "enabled": true
-        },
-        "SPAWN POTFRIEND GANG": {
-            "chance": 50,
-            "basechance": 50,
-            "enabled": true
-        },
-        "SPAWN A FRIENDLY TICHE": {
-            "chance": 20,
-            "basechance": 20,
-            "enabled": true
-        },
-        "SPAWN A GIANT RAT": {
-            "chance": 40,
-            "basechance": 40,
-            "enabled": true
-        },
-        "SPAWN A FRIENDLY GIANT RAT": {
-            "chance": 40,
-            "basechance": 40,
-            "enabled": true
-        },
-        "SPAWN A DRAGON": {
-            "chance": 10,
-            "basechance": 10,
-            "enabled": true
-        },
-        "SPAWN A FRIENDLY DRAGON": {
-            "chance": 10,
-            "basechance": 10,
-            "enabled": true
-        }
+        "Ultra-Speed": { "chance": 100, "basechance": 100, "enabled": true },
+        "Überschall-Speed": { "chance": 60, "basechance": 60, "enabled": true },
+        "Verlangsamung": { "chance": 100, "basechance": 100, "enabled": true },
+        "Hitless-Challenge": { "chance": 20, "basechance": 20, "enabled": true },
+        "Keine Ausdauer": { "chance": 100, "basechance": 100, "enabled": true },
+        "HP heilen": { "chance": 100, "basechance": 100, "enabled": true },
+        "Spieler töten": { "chance": 10, "basechance": 10, "enabled": true },
+        "Lag-Spieler": { "chance": 80, "basechance": 80, "enabled": true },
+        "Zeitlupe": { "chance": 100, "basechance": 100, "enabled": true },
+        "Doppelte Geschwindigkeit": { "chance": 100, "basechance": 100, "enabled": true },
+        "Fake-Absturz": { "chance": 70, "basechance": 70, "enabled": true },
+        "Potato PC": { "chance": 60, "basechance": 60, "enabled": true },
+        "Australien-Simulator": { "chance": 40, "basechance": 40, "enabled": true },
+        "Ultra-Zoom": { "chance": 35, "basechance": 35, "enabled": true },
+        "Quake-Pro-Sichtfeld": { "chance": 100, "basechance": 100, "enabled": true },
+        "Riesen-Spieler": { "chance": 75, "basechance": 75, "enabled": true },
+        "Mini-Spieler": { "chance": 75, "basechance": 75, "enabled": true },
+        "Breiter Spieler": { "chance": 75, "basechance": 75, "enabled": true },
+        "Paper Mario": { "chance": 75, "basechance": 75, "enabled": true },
+        "Glitch-Spieler": { "chance": 35, "basechance": 35, "enabled": true },
+        "Zufällige Waffe": { "chance": 100, "basechance": 100, "enabled": true },
+        "Jede Sekunde eine zufällige Waffe": { "chance": 50, "basechance": 50, "enabled": true },
+        "Nicht bewegen!": { "chance": 20, "basechance": 20, "enabled": true },
+        "Alle NPCs zum Spieler teleportieren": { "chance": 10, "basechance": 10, "enabled": true },
+        "Spieler zu zufälligem NPC teleportieren": { "chance": 10, "basechance": 10, "enabled": true },
+        "Zu zufälligem Ort der Gnade teleportieren": { "chance": 20, "basechance": 20, "enabled": true },
+        "-5 oder +5 auf zufälligen Wert": { "chance": 60, "basechance": 60, "enabled": true },
+        "-5 oder +5 auf Lebenskraft": { "chance": 60, "basechance": 60, "enabled": true },
+        "-5 oder +5 auf Konzentration": { "chance": 60, "basechance": 60, "enabled": true },
+        "-5 oder +5 auf Ausdauer": { "chance": 60, "basechance": 60, "enabled": true },
+        "-5 oder +5 auf Stärke": { "chance": 60, "basechance": 60, "enabled": true },
+        "-5 oder +5 auf Geschicklichkeit": { "chance": 60, "basechance": 60, "enabled": true },
+        "-5 oder +5 auf Intelligenz": { "chance": 60, "basechance": 60, "enabled": true },
+        "-5 oder +5 auf Glaube": { "chance": 60, "basechance": 60, "enabled": true },
+        "-5 oder +5 auf Arkanität": { "chance": 60, "basechance": 60, "enabled": true },
+        "3 Hunde spawnen": { "chance": 60, "basechance": 60, "enabled": true },
+        "3 Ratten spawnen": { "chance": 80, "basechance": 80, "enabled": true },
+        "3 Falken spawnen": { "chance": 40, "basechance": 40, "enabled": true },
+        "Radahn spawnen": { "chance": 10, "basechance": 10, "enabled": true },
+        "Fake-Radahn spawnen": { "chance": 60, "basechance": 60, "enabled": true },
+        "Alle Werte zufällig verteilen": { "chance": 15, "basechance": 15, "enabled": true },
+        "Zufälliger Talisman": { "chance": 100, "basechance": 100, "enabled": true },
+        "Zufälliger Gegenstand": { "chance": 100, "basechance": 100, "enabled": true },
+        "Zufällige Waffe geschenkt": { "chance": 100, "basechance": 100, "enabled": true },
+        "Zufällige Rüstung": { "chance": 100, "basechance": 100, "enabled": true },
+        "Malenia spawnen": { "chance": 10, "basechance": 10, "enabled": true },
+        "Unsichtbaren Attentäter spawnen": { "chance": 15, "basechance": 15, "enabled": true },
+        "Freundlichen Hund spawnen": { "chance": 100, "basechance": 100, "enabled": true },
+        "Zufällige Zwischensequenz": { "chance": 30, "basechance": 30, "enabled": true },
+        "Topf-Freund spawnen": { "chance": 80, "basechance": 80, "enabled": true },
+        "Topf-Freund-Gang spawnen": { "chance": 50, "basechance": 50, "enabled": true },
+        "Freundliche Tiche spawnen": { "chance": 20, "basechance": 20, "enabled": true },
+        "Riesenratte spawnen": { "chance": 40, "basechance": 40, "enabled": true },
+        "Freundliche Riesenratte spawnen": { "chance": 40, "basechance": 40, "enabled": true },
+        "Drachen spawnen": { "chance": 10, "basechance": 10, "enabled": true },
+        "Freundlichen Drachen spawnen": { "chance": 10, "basechance": 10, "enabled": true }
     }
 }

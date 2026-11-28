@@ -6,7 +6,7 @@ const version = "1.0";
 const config = require('./config.json');
 const http = require('http');
 const path = require('path');
-
+ 
 const client = new tmi.Client();
 const wss = new WebSocket.Server({ port: 37219 });
 
@@ -159,25 +159,25 @@ function broadcastState() {
 
 let isKeyActive = false;
 function processKeypresses(actionname) {
-    if (actionname === "Ultra Speed"){
+    if (actionname === "Ultra-Speed"){
         ks.startBatch()
             .batchTypeCombination(['F21'], 3000)
             .batchTypeCombination(['F21'])
         .sendBatch();
 
-    }else if(actionname === "Hypersonic Speed"){
+    }else if(actionname === "Überschall-Speed"){
         ks.startBatch()
             .batchTypeCombination(['F21', '1'], 3000)
             .batchTypeCombination(['F21', '1'])
         .sendBatch();
 
-    }else if(actionname === "Slow Down"){
+    }else if(actionname === "Verlangsamung"){
         ks.startBatch()
             .batchTypeCombination(['F21', '2'], 3000)
             .batchTypeCombination(['F21', '2'])
         .sendBatch();
 
-    }else if(actionname === "Hitless Challenge"){
+    }else if(actionname === "Hitless-Challenge"){
         const intvid = setInterval(() => {
             ks.sendCombination(['F24', '1']);
         }, 1000);
@@ -195,7 +195,7 @@ function processKeypresses(actionname) {
             }, 1000);
         }, 5000);
 
-    }else if(actionname === "No Stamina"){
+    }else if(actionname === "Keine Ausdauer"){
         const intvid = setInterval(() => {
             ks.sendCombination(['F15']);
         }, 200);
@@ -209,16 +209,16 @@ function processKeypresses(actionname) {
             }, 1000);
         }, 5000);
 
-    }else if(actionname === "Heal HP"){
+    }else if(actionname === "HP heilen"){
         ks.sendCombination(['F19', '9']);
 
-    }else if(actionname === "Kill Player"){
+    }else if(actionname === "Spieler töten"){
         ks.sendCombination(['F24', '2']);
 
-    }else if(actionname === "Laggy Player"){
+    }else if(actionname === "Lag-Spieler"){
        ks.sendCombination(['F17']);
 
-    }else if(actionname === "Slow Motion"){
+    }else if(actionname === "Zeitlupe"){
         ks.sendKey('F18');
 
         setTimeout(() => {
@@ -231,7 +231,7 @@ function processKeypresses(actionname) {
             }, 1000);
         }, 5000);
 
-    }else if(actionname === "Double Time"){
+    }else if(actionname === "Doppelte Geschwindigkeit"){
         ks.sendCombination(['F18', '1']);
 
         setTimeout(() => {
@@ -243,14 +243,14 @@ function processKeypresses(actionname) {
             }, 1000);
         }, 5000);
 
-    }else if(actionname === "Fake Crash"){
+    }else if(actionname === "Fake-Absturz"){
         ks.startBatch()
             .batchTypeCombination(['F18', '2'], Math.floor(Math.random() * 2000) + 2500)
             .batchTypeCombination(['F18', '2'], Math.floor(Math.random() * 2000) + 2250)
             
         .sendBatch();
 
-    }else if(actionname === "Bad PC"){
+    }else if(actionname === "Potato PC"){
         let state = false;
 
         const intvid = setInterval(() => {
@@ -282,43 +282,43 @@ function processKeypresses(actionname) {
             }, 1000);
         }, 5000);
         
-    }else if(actionname === "Aussie Simulator"){
+    }else if(actionname === "Australien-Simulator"){
         ks.startBatch()
             .batchTypeCombination(['F20', '2'], 3000)
             .batchTypeCombination(['F20', '2'])
         .sendBatch()
 
-    }else if(actionname === "Ultra Zoom"){
+    }else if(actionname === "Ultra-Zoom"){
         ks.startBatch()
             .batchTypeCombination(['F20', '1'], 3000)
             .batchTypeCombination(['F20', '1'])
         .sendBatch();
 
-    }else if(actionname === "Quake Pro FOV"){
+    }else if(actionname === "Quake-Pro-Sichtfeld"){
         ks.startBatch()
             .batchTypeCombination(['F20'], 3000)
             .batchTypeCombination(['F20'])
         .sendBatch();
 
-    }else if(actionname === "Giant Player"){
+    }else if(actionname === "Riesen-Spieler"){
         ks.startBatch()
             .batchTypeCombination(['F22', '1'], 3000)
             .batchTypeCombination(['F22', '1'])
         .sendBatch();
 
-    }else if(actionname === "Small Player"){
+    }else if(actionname === "Mini-Spieler"){
         ks.startBatch()
             .batchTypeCombination(['F22'], 3000)
             .batchTypeCombination(['F22'])
         .sendBatch();
 
-    }else if(actionname === "Wide Player"){
+    }else if(actionname === "Breiter Spieler"){
         ks.startBatch()
             .batchTypeCombination(['F22', '3'], 3000)
             .batchTypeCombination(['F22', '3'])
         .sendBatch();
 
-    }else if(actionname === "Glitchy Player"){
+    }else if(actionname === "Glitch-Spieler"){
         ks.startBatch()
             .batchTypeCombination(['F22', '4'], 3000)
             .batchTypeCombination(['F22', '4'])
@@ -330,226 +330,226 @@ function processKeypresses(actionname) {
             .batchTypeCombination(['F22', '2'])
         .sendBatch();
 
-    }else if(actionname === "Spawn 3 Dogs"){
+    }else if(actionname === "3 Hunde spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['F16', '8'], 450)  
         .sendBatch();
            
-    }else if(actionname === "Spawn 3 Rats"){
+    }else if(actionname === "3 Ratten spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['F16', '7'], 450)  
         .sendBatch();
       
-    }else if(actionname === "Spawn 3 Hawks"){
+    }else if(actionname === "3 Falken spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['F16', '6'], 450)
         .sendBatch();
         
-    }else if(actionname === "Spawn Promised Consort Radahn"){
+    }else if(actionname === "Radahn spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['F16', '5'], 450)
         .sendBatch();
 
-    }else if(actionname === "Spawn Fake Promised Consort Radahn"){
+    }else if(actionname === "Fake-Radahn spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['F16', '4'], 450)  
         .sendBatch();
         
-    }else if(actionname === "Randomise All Stats"){
+    }else if(actionname === "Alle Werte zufällig verteilen"){
 
         ks.startBatch()
             .batchTypeCombination(['numpad3'], 10000)
             .batchTypeCombination(['numpad3'], 10)
         .sendBatch();
         
-    }else if(actionname === "-5 or +5 to Vigor"){
+    }else if(actionname === "-5 oder +5 auf Lebenskraft"){
 
         ks.startBatch()
             .batchTypeCombination(['numpad3', '1'], 10000)
             .batchTypeCombination(['numpad3', '1'], 10)
         .sendBatch();
         
-    }else if(actionname === "-5 or +5 to Mind"){
+    }else if(actionname === "-5 oder +5 auf Konzentration"){
 
         ks.startBatch()
             .batchTypeCombination(['numpad3', '2'], 10000)
             .batchTypeCombination(['numpad3', '2'], 10)
         .sendBatch();
         
-    }else if(actionname === "-5 or +5 to Endurance"){
+    }else if(actionname === "-5 oder +5 auf Ausdauer"){
 
         ks.startBatch()
             .batchTypeCombination(['numpad3', '3'], 10000)
             .batchTypeCombination(['numpad3', '3'], 10)
         .sendBatch();
         
-    }else if(actionname === "-5 or +5 to Strength"){
+    }else if(actionname === "-5 oder +5 auf Stärke"){
 
         ks.startBatch()
             .batchTypeCombination(['numpad3', '4'], 10000)
             .batchTypeCombination(['numpad3', '4'], 10)
         .sendBatch();
         
-    }else if(actionname === "-5 or +5 to Dexterity"){
+    }else if(actionname === "-5 oder +5 auf Geschicklichkeit"){
 
         ks.startBatch()
             .batchTypeCombination(['numpad3', '5'], 10000)
             .batchTypeCombination(['numpad3', '5'], 10)
         .sendBatch();
         
-    }else if(actionname === "-5 or +5 to Intelligence"){
+    }else if(actionname === "-5 oder +5 auf Intelligenz"){
 
         ks.startBatch()
             .batchTypeCombination(['numpad3', '6'], 10000)
             .batchTypeCombination(['numpad3', '6'], 10)
         .sendBatch();
         
-    }else if(actionname === "-5 or +5 to Faith"){
+    }else if(actionname === "-5 oder +5 auf Glaube"){
 
         ks.startBatch()
             .batchTypeCombination(['numpad3', '7'], 10000)
             .batchTypeCombination(['numpad3', '7'], 10)
         .sendBatch();
         
-    }else if(actionname === "-5 or +5 to Arcane"){
+    }else if(actionname === "-5 oder +5 auf Arkanität"){
 
         ks.startBatch()
             .batchTypeCombination(['numpad3', '8'], 10000)
             .batchTypeCombination(['numpad3', '8'], 10)
         .sendBatch();
         
-    }else if(actionname === "SPAWN MALENIA"){
+    }else if(actionname === "Malenia spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['f16', '3'])
         .sendBatch();
         
-    }else if(actionname === "SPAWN INVISIBLE ASSASIN"){
+    }else if(actionname === "Unsichtbaren Attentäter spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['f16', '2'])
         .sendBatch();
         
-    }else if(actionname === "SPAWN A FRIENDLY DOG"){
+    }else if(actionname === "Freundlichen Hund spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['f16', '1'])
         .sendBatch();
         
-    }else if(actionname === "SPAWN A POT FRIEND"){
+    }else if(actionname === "Topf-Freund spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['f16', '9'])
         .sendBatch();
         
-    }else if(actionname === "SPAWN POTFRIEND GANG"){
+    }else if(actionname === "Topf-Freund-Gang spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['f16', '0'])
         .sendBatch();
         
-    }else if(actionname === "SPAWN A FRIENDLY TICHE"){
+    }else if(actionname === "Freundliche Tiche spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['f17', '1'])
         .sendBatch();
         
-    }else if(actionname === "SPAWN A GIANT RAT"){
+    }else if(actionname === "Riesenratte spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['f17', '2'])
         .sendBatch();
         
-    }else if(actionname === "SPAWN A FRIENDLY GIANT RAT"){
+    }else if(actionname === "Freundliche Riesenratte spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['f17', '3'])
         .sendBatch();
         
-    }else if(actionname === "SPAWN A DRAGON"){
+    }else if(actionname === "Drachen spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['f17', '4'])
         .sendBatch();
         
-    }else if(actionname === "SPAWN A FRIENDLY DRAGON"){
+    }else if(actionname === "Freundlichen Drachen spawnen"){
 
         ks.startBatch()
             .batchTypeCombination(['f17', '5'])
         .sendBatch();
         
-    }else if(actionname === "GIVE RANDOM WEAPON"){
+    }else if(actionname === "Zufällige Waffe geschenkt"){
         ks.startBatch()
             .batchTypeCombination(['F13', '1'], 3000)
             .batchTypeCombination(['F13', '1'])
         .sendBatch()
 
-    }else if(actionname === "GIVE RANDOM ARMOR"){
+    }else if(actionname === "Zufällige Rüstung"){
         ks.startBatch()
             .batchTypeCombination(['F13', '2'], 3000)
             .batchTypeCombination(['F13', '2'])
         .sendBatch()
 
-    }else if(actionname === "GIVE RANDOM TALISMAN"){
+    }else if(actionname === "Zufälliger Talisman"){
         ks.startBatch()
             .batchTypeCombination(['F13', '3'], 3000)
             .batchTypeCombination(['F13', '3'])
         .sendBatch()
 
-    }else if(actionname === "GIVE RANDOM ITEM"){
+    }else if(actionname === "Zufälliger Gegenstand"){
         ks.startBatch()
             .batchTypeCombination(['F13', '4'], 3000)
             .batchTypeCombination(['F13', '4'])
         .sendBatch()
 
-    }else if(actionname === "Random Weapon"){
+    }else if(actionname === "Zufällige Waffe"){
         ks.startBatch()
             .batchTypeCombination(['F23'], 3000)
             .batchTypeCombination(['F23'])
         .sendBatch()
 
-    }else if(actionname === "Random Weapon Every Second"){
+    }else if(actionname === "Jede Sekunde eine zufällige Waffe"){
         ks.startBatch()
             .batchTypeCombination(['F23', '1'], 3000)
             .batchTypeCombination(['F23', '1'])
         .sendBatch()
 
-    }else if(actionname === "Stop Moving"){
+    }else if(actionname === "Nicht bewegen!"){
         ks.startBatch()
             .batchTypeCombination(['F21', '3'], 3000)
             .batchTypeCombination(['F21', '3'])
         .sendBatch()
 
-    }else if(actionname === "TP all NPCs to Player"){
+    }else if(actionname === "Alle NPCs zum Spieler teleportieren"){
         ks.startBatch()
             .batchTypeCombination(['F14'], 3000)
             .batchTypeCombination(['F14'])
         .sendBatch()
 
-    }else if(actionname === "TP Player to random NPC"){
+    }else if(actionname === "Spieler zu zufälligem NPC teleportieren"){
         ks.startBatch()
             .batchTypeCombination(['F14', '1'], 3000)
             .batchTypeCombination(['F14', '1'])
         .sendBatch()
 
-    }else if(actionname === "-5 or +5 to random stat"){
+    }else if(actionname === "-5 oder +5 auf zufälligen Wert"){
         ks.startBatch()
             .batchTypeCombination(['F14', '4'], 3000)
             .batchTypeCombination(['F14', '4'])
         .sendBatch()
 
-    }else if(actionname === "Play Random Cutscene"){
+    }else if(actionname === "Zufällige Zwischensequenz"){
         ks.startBatch()
             .batchTypeCombination(['F19',], 5000)
             .batchTypeCombination(['F19'])
         .sendBatch()
 
-    }else if(actionname === "Teleport to random grace"){
+    }else if(actionname === "Zu zufälligem Ort der Gnade teleportieren"){
         ks.startBatch()
             .batchTypeCombination(['F18', '3'], 5000)
             .batchTypeCombination(['F18', '3'])
@@ -558,7 +558,6 @@ function processKeypresses(actionname) {
     }
 
 }
-
 
 let retardproblemrequiresretardsolution = false;
 let savetimer = 0;
@@ -614,7 +613,7 @@ client.on('message', (channel, tags, message, self) => {
     const [first, ...rest] = message.split(" ");
     const convfirst = first.toString().toLowerCase();
 
-    if ((convfirst === '+start') && (tags.username === 'sonku___' || tags.username === 'devpoland' || tags.username === channel.substring(1))){
+    if ((convfirst === '+start') && tags.username === channel.substring(1)){
         if (chaosStarted) return console.log(`${tags.username} the chaos already started, why are we trying again?`)
 
         chaosStarted = true;
@@ -631,7 +630,7 @@ client.on('message', (channel, tags, message, self) => {
             timer = savetimer;
         }
 
-    }else if(convfirst === '+stop' && (tags.username === 'sonku___' || tags.username === 'devpoland' || tags.username === channel.substring(1))){
+    }else if(convfirst === '+stop' && tags.username === channel.substring(1)){
         if (chaosStarted){
             chaosStarted = false;
             console.log('THE CHAOS HAS BEEN STOPPED.');
