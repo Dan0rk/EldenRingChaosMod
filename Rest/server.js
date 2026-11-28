@@ -25,7 +25,7 @@ wss.on('connection', (ws) => {
     
                     ws.send(JSON.stringify({
                         action: 'config',
-                        config: JSON.parse(fileData)
+                        config: JSON.parse(fileData.replace(/^\uFEFF/, ''));
                     }));
                 });
             }
@@ -37,7 +37,7 @@ wss.on('connection', (ws) => {
                         return;
                     }
     
-                    let jsonData = JSON.parse(fileData);
+                    let jsonData = JSON.parse(fileData.replace(/^\uFEFF/, ''));
     
                     const keys = data.key.split('.');
                     let target = jsonData;
@@ -62,7 +62,7 @@ wss.on('connection', (ws) => {
             
                     let jsonData;
                     try {
-                        jsonData = JSON.parse(fileData);
+                        jsonData = JSON.parse(fileData.replace(/^\uFEFF/, ''));
                     } catch (parseErr) {
                         console.error('Error parsing JSON:', parseErr);
                         return;

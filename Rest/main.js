@@ -35,7 +35,7 @@ http.createServer(async (req, res) => {
 async function readChannel() {
     try {
         const data = await fs.readFile('config.json', 'utf8');
-        const jsonData = JSON.parse(data);
+        const jsonData = JSON.parse(data.replace(/^\uFEFF/, ''));
 
         if (jsonData.channel !== '-'){
             client.connect().then(() => {
@@ -60,36 +60,6 @@ async function readChannel() {
     }
 }
 readChannel();
-
-
-async function checkVer() {
-    const url = "https://devpoland.xyz/api/elden-ring-chaos-mod-ver";
-    try {
-        const response = await fetch(url);
-
-        if (!response.ok) {
-            throw new Error(`Response status: ${response.status}`);
-        }
-  
-      const json = await response.json();
-      const ver = json.version;
-      
-      if (ver != version){
-        console.error([
-            "                      ",
-            "     You are running an outdated version of the mod!               ",
-            " Head over to github.com/devPoland/EldenRingChaosMod/releases               ",
-            "             For the latest mod release!               ",
-            `      Your Version: ${version} vs Latest Version: ${ver}                `,
-            "                      ",
-        ].join("\n"))
-      }
-
-    } catch (error) {
-      console.error("Something went wrong while trying to fetch latest version.");
-    }
-}
-checkVer();
 
 function getEnabledTriggers() {
     return Object.entries(config.triggers)
